@@ -1,0 +1,145 @@
+//next_date.c
+#include<stdio.h>
+void main(){
+    int dd,mm,yy;
+    printf("please enter the date in DD-MM-YYYY format\n");
+    scanf("%d-%d-%d",&dd,&mm,&yy);
+    printf("%d-%d-%d\n",dd,mm,yy);
+
+if((dd>=1 && dd<=31) &&  (mm>=1 && mm<=12)){
+    if(yy%400==0 || (yy%100!=0 && yy%4==0)){
+        switch (dd)
+    {
+    case 31 :
+        if( mm==4 || mm==6 || mm==9 || mm==11 || mm==2){
+            printf("please enter valid date\n");
+        } else {
+            if(mm==12){
+                dd=1;
+                mm=1;
+                yy+=1;
+                printf("%d-%d-%d",dd,mm,yy);
+            } else{
+                dd=1;
+                mm+=1;
+                printf("%d-%d-%d",dd,mm,yy);
+            }
+        }
+                break;
+    case 30 :
+            if( mm==4 || mm==6 || mm==9 || mm==11){
+                dd=1;
+                mm+=1;
+                printf("%d-%d-%d",dd,mm,yy);
+            } else{
+                dd+=1;
+                printf("%d-%d-%d",dd,mm,yy);
+            
+            }
+            break;
+    case 29:
+        if(mm==2){
+            dd=1;
+            mm+=1;
+            printf("%d-%d-%d",dd,mm,yy);
+        } else{
+            dd+=1;
+            printf("%d-%d-%d",dd,mm,yy);
+        
+        }
+        break;
+    
+    default:
+        dd+=1;
+        printf("%d-%d-%d",dd,mm,yy);
+        break;
+    }
+    printf("\nnext date is - %d",dd);
+    switch (mm)
+    {
+    case 1: printf("-Jan-");break;
+    case 2: printf("-Feb-");break;
+    case 3: printf("-March-");break;
+    case 4: printf("-April-");break;
+    case 5: printf("-May-");break;
+    case 6: printf("-Jun-");break;
+    case 7: printf("-July-");break;
+    case 8: printf("-Aug-");break;
+    case 9: printf("-Sept-");break;
+    case 10: printf("-Oct-");break;
+    case 11: printf("-Nov-");break;
+    case 12: printf("-Dec-");break;
+    }
+    printf("%d",yy);
+        
+    } else {
+
+         switch (dd)
+    {
+    case 31 :
+      
+        if( mm==4 || mm==6 || mm==9 || mm==11 || mm==2){
+            printf("please enter valid date\n");
+        } else {
+            if(mm==12){
+                dd=1;
+                mm=1;
+                yy+=1;
+                printf("%d-%d-%d",dd,mm,yy);
+            } else{
+                dd=1;
+                mm+=1;
+                printf("%d-%d-%d",dd,mm,yy);
+            }
+        }
+                break;
+    case 30 :
+        if( mm==4 || mm==6 || mm==9 || mm==11){
+            dd=1;
+            mm+=1;
+            printf("%d-%d-%d",dd,mm,yy);
+        } else{
+            dd+=1;
+            printf("%d-%d-%d",dd,mm,yy);
+        
+        }
+        break;
+    case 28:
+        if(mm==2){
+            dd=1;
+            mm+=1;
+            printf("%d-%d-%d",dd,mm,yy);
+        } else{
+            dd+=1;
+            printf("%d-%d-%d",dd,mm,yy);
+        
+        }
+        break;
+    
+    default:
+        dd+=1;
+        printf("%d-%d-%d",dd,mm,yy);
+        break;
+    }
+    printf("\nnext date is - %d",dd);
+    switch (mm)
+    {
+    case 1: printf("-Jan-");break;
+    case 2: printf("-Feb-");break;
+    case 3: printf("-March-");break;
+    case 4: printf("-April-");break;
+    case 5: printf("-May-");break;
+    case 6: printf("-Jun-");break;
+    case 7: printf("-July-");break;
+    case 8: printf("-Aug-");break;
+    case 9: printf("-Sept-");break;
+    case 10: printf("-Oct-");break;
+    case 11: printf("-Nov-");break;
+    case 12: printf("-Dec-");break;
+    }
+    printf("%d",yy);
+    }
+} else printf("please enter valid date\n");
+    
+
+}
